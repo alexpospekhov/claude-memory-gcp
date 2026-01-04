@@ -1,0 +1,43 @@
+{
+  "name": "claude-memory-gcp",
+  "version": "0.5.0-beta",
+  "description": "Persistent memory for Claude Code with PostgreSQL + Vertex AI hybrid search",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "migrate": "tsx src/database/migrate.ts",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "claude",
+    "mcp",
+    "memory",
+    "postgresql",
+    "vertex-ai",
+    "embeddings"
+  ],
+  "author": "alexpo-hf",
+  "license": "MIT",
+  "dependencies": {
+    "@google-cloud/aiplatform": "^3.34.0",
+    "@google-cloud/secret-manager": "^5.6.0",
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "pg": "^8.13.1",
+    "pgvector": "^0.2.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
