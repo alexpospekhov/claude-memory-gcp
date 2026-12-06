@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "claude-memory-gcp: Persistent External Memory Architecture for Agentic CLI Workflows"
+message: "If you use claude-memory-gcp in your systems or research, please cite this software release."
+type: software
+authors:
+  - given-names: Alex
+    family-names: Pospekhov
+    orcid: "https://orcid.org/0009-0006-0382-4576"
+repository-code: "https://github.com/alexpospekhov/claude-memory-gcp"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-06"
+keywords:
+  - agent-memory
+  - pgvector
+  - postgresql
+  - vertex-ai
+  - hybrid-search
+  - mcp
