@@ -1,0 +1,32 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "claude-memory-gcp",
+  "description": "Persistent external memory architecture for agentic CLI workflows combining PostgreSQL (pgvector) on Cloud SQL with Vertex AI vector embeddings for hybrid retrieval.",
+  "codeRepository": "https://github.com/alexpospekhov/claude-memory-gcp",
+  "url": "https://github.com/alexpospekhov/claude-memory-gcp",
+  "version": "1.0.0",
+  "datePublished": "2026-12-06",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": [
+    "Python",
+    "SQL"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-0382-4576",
+      "givenName": "Alex",
+      "familyName": "Pospekhov",
+      "url": "https://alexpospekhov.com"
+    }
+  ],
+  "keywords": [
+    "agent-memory",
+    "pgvector",
+    "postgresql",
+    "vertex-ai",
+    "hybrid-search",
+    "mcp"
+  ]
+}
